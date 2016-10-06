@@ -56,6 +56,13 @@ Connection from '''CT11''' to '''PC'''
  8 -> 8
  Other pins are not connected
 
+Connection from '''NAT MCH M4''' to '''PC'''
+
+ RJ45F -> DB9F
+ 5 -> 2
+ 6 -> 3
+ 4 -> 5
+
 Connection from '''Moxa''' to '''PC'''
 
  RJ45F -> DB9F
