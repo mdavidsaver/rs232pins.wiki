@@ -1,0 +1,127 @@
+= Serial Cable Pinout =
+
+== RJ45 Cables ==
+
+Connection from '''MVME3100''' to '''Moxa terminal server'''
+
+Pinout is the standard ethernet straight through cable, but with the middle two wire (blue and white/blue) swapped at one end.
+
+ RJ45F -> RJ45F
+ 
+ 1 -> 8
+ 2 -> 7
+ 3 -> 6
+ 4 -> 5
+ 5 -> 4
+ 6 -> 3
+ 7 -> 2
+ 8 -> 1
+
+Connection from '''CT11''' to '''Moxa terminal server'''
+
+Note that this cable in not symmetric
+
+ RJ45F (Moxa) -> RJ45F (CT11)
+ 
+ 1 -> 8
+ 2 -> 6
+ 3 -> 1
+ 4 -> 3
+ 5 -> 4
+ 6 -> 5
+ 7 -> 2
+ 8 -> 7
+
+== RJ45 to DB9 Adapters ==
+
+Connection from '''MVME3100''' to '''PC'''
+
+ RJ45F -> DB9F
+ 
+ 4 -> 2
+ 5 -> 3
+ 3 -> 5
+ Other pins are not connected
+
+Connection from '''CT11''' to '''PC'''
+
+ RJ45F -> DB9F
+ 
+ 1 -> 4
+ 3 -> 6
+ 4 -> 5
+ 5 -> 3
+ 6 -> 2
+ 7 -> 7
+ 8 -> 8
+ Other pins are not connected
+
+Connection from '''Moxa''' to '''PC'''
+
+ RJ45F -> DB9F
+ 
+ 1 -> 4
+ 2 -> 8
+ 3 -> 5
+ 4 -> 2
+ 5 -> 3
+ 6 -> 1
+ 7 -> 7
+ 8 -> 6
+
+[http://www.conserver.com/consoles/Signals/signals.html More information]
+
+== DB9 to DB9 ==
+
+Null Modem
+
+ DB9F -> DB9F
+ 
+ 2 -> 3
+ 3 -> 2
+ 4 -> 6
+ 5 -> 5
+ 6 -> 4
+ 7 -> 8
+ 8 -> 7
+ 
+ 1 -> 4 (optional)
+ 4 -> 1 (optional)
+
+The connections for Carrier Detect (pin #1) can be omitted for solderless adapters.
+
+== Info ==
+
+Wire colors for solderless DB9F to RJ45F adapter (Digikey P/N 046-0001-ND)
+
+ RJ45F
+ 
+ 1 - Blue
+ 2 - Orange
+ 3 - Black
+ 4 - Red
+ 5 - Green
+ 6 - Yellow
+ 7 - Brown
+ 8 - White
+
+Standard Ethernet TIA/EIA 568A wire colors
+
+ RF45F
+ 
+ 1 - Green/White
+ 2 - Green
+ 3 - Orange/White
+ 4 - Blue
+ 5 - Blue/White
+ 6 - Orange
+ 7 - Brown/White
+ 8 - Brown
+
+Moxa ports are DTE. If the serial device is pinned to the DCE standard, then the cable ends up being straight through. If the cable is straight through, then the following wires should be connected in a RJ45->DSub9 connector, assuming no handshaking required. This allows a standard Ethernet cable to be used between the two adapters.
+
+ RJ45 -> DSub9M or DSub9F
+ 
+ 2 - Red
+ 3 - Green
+ 5 - Black
