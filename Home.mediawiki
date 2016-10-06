@@ -92,7 +92,7 @@ The connections for Carrier Detect (pin #1) can be omitted for solderless adapte
 
 == Info ==
 
-Wire colors for solderless DB9F to RJ45F adapter (Digikey P/N 046-0001-ND)
+Wire colors for solderless DB9F to RJ45F adapter (Digikey P/Ns 046-0001-ND and RJADK09S7080831-ND)
 
  RJ45F
  
