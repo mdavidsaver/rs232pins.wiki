@@ -7,7 +7,6 @@ Connection from '''MVME3100''' to '''Moxa terminal server'''
 Pinout is the standard ethernet straight through cable, but with the middle two wire (blue and white/blue) swapped at one end.
 
  RJ45F -> RJ45F
- 
  1 -> 8
  2 -> 7
  3 -> 6
@@ -21,8 +20,7 @@ Connection from '''CT11''' to '''Moxa terminal server'''
 
 Note that this cable in not symmetric
 
- RJ45F (Moxa) -> RJ45F (CT11)
- 
+ RJ45F (Moxa) -> RJ45F (CT11) 
  1 -> 8
  2 -> 6
  3 -> 1
@@ -37,7 +35,6 @@ Note that this cable in not symmetric
 Connection from '''MVME3100''' to '''PC'''
 
  RJ45F -> DB9F
- 
  4 -> 2
  5 -> 3
  3 -> 5
@@ -46,7 +43,6 @@ Connection from '''MVME3100''' to '''PC'''
 Connection from '''CT11''' to '''PC'''
 
  RJ45F -> DB9F
- 
  1 -> 4
  3 -> 6
  4 -> 5
@@ -66,7 +62,6 @@ Connection from '''NAT MCH M4''' to '''PC'''
 Connection from '''Moxa''' to '''PC'''
 
  RJ45F -> DB9F
- 
  1 -> 4
  2 -> 8
  3 -> 5
@@ -83,7 +78,6 @@ Connection from '''Moxa''' to '''PC'''
 Null Modem
 
  DB9F -> DB9F
- 
  2 -> 3
  3 -> 2
  4 -> 6
@@ -102,7 +96,6 @@ The connections for Carrier Detect (pin #1) can be omitted for solderless adapte
 Wire colors for solderless DB9F to RJ45F adapter (Digikey P/Ns 046-0001-ND and RJADK09S7080831-ND)
 
  RJ45F
- 
  1 - Blue
  2 - Orange
  3 - Black
@@ -115,7 +108,6 @@ Wire colors for solderless DB9F to RJ45F adapter (Digikey P/Ns 046-0001-ND and R
 Standard Ethernet TIA/EIA 568A wire colors
 
  RF45F
- 
  1 - Green/White
  2 - Green
  3 - Orange/White
@@ -125,10 +117,11 @@ Standard Ethernet TIA/EIA 568A wire colors
  7 - Brown/White
  8 - Brown
 
+Pin 1 is left when looking at a jack.
+
 Moxa ports are DTE. If the serial device is pinned to the DCE standard, then the cable ends up being straight through. If the cable is straight through, then the following wires should be connected in a RJ45->DSub9 connector, assuming no handshaking required. This allows a standard Ethernet cable to be used between the two adapters.
 
  RJ45 -> DSub9M or DSub9F
- 
  2 - Red
  3 - Green
  5 - Black
